@@ -12,12 +12,13 @@
 /* ---------- Vertical left nav ---------- */
 .side-nav {
   position: fixed;
-  left: max(14px, calc((100vw - var(--container)) / 2 - 56px));
+  right: calc((100vw + var(--container)) / 2);
   top: 50%;
-  transform: translateY(-50%);
+  translate: 0 -50%;
   z-index: 50;
   display: flex;
   flex-direction: column;
+  align-items: flex-end;
   gap: 4px;
 }
 
@@ -32,6 +33,7 @@
   transition: background var(--t-fast) var(--ease-out),
     border-color var(--t-fast) var(--ease-out), color var(--t-fast) var(--ease-out);
 }
+.side-nav a:focus-visible,
 .side-nav a:hover,
 .side-nav a.is-active {
   background: var(--card-hover);
@@ -67,6 +69,7 @@
   overflow: hidden;
   transition: max-width var(--t-med) var(--ease-out), opacity var(--t-med) var(--ease-out);
 }
+.side-nav a:focus-visible .side-label,
 .side-nav a:hover .side-label,
 .side-nav a.is-active .side-label {
   max-width: 140px;
@@ -95,8 +98,8 @@
   z-index: 50;
 }
 
-/* On mobile the left nav crowds the screen — hide it entirely.
+/* Show the dock only when both gutters have room for its expanded labels.
    The theme toggle and scroll-progress bar remain. */
-@media (max-width: 768px) {
+@media (max-width: 1439px) {
   .side-nav { display: none; }
 }

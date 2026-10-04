@@ -35,7 +35,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/nipun-maisheri/',
   github: 'https://github.com/nmaisheri',
   resume: '/resume.pdf',
-  resumeUpdated: 'Updated August 2025',
+  resumeUpdated: 'Updated October 2026',
 }
 
 export const projects = [
@@ -133,6 +133,19 @@ export const projects = [
 
 export const experiences = [
   {
+    id: 4,
+    title: 'Teaching Fellow & Technical Lead',
+    company: 'ENES100, University of Maryland',
+    duration: 'August 2026 – Present',
+    location: 'College Park, MD',
+    description:
+      'Maintain the course’s Svelte web platform and lead its machine learning section, supporting students building autonomous vehicle projects.',
+    achievements: [
+      'Own maintenance and technical direction for the course’s Svelte web platform, delivering simulations, documentation, and technical resources used by over 4,000 engineering students and 40+ faculty members.',
+      'Maintain student-facing machine learning content and tooling, supporting engineering teams integrating ML, Arduino, and embedded hardware into autonomous vehicle projects.',
+    ],
+  },
+  {
     id: 1,
     title: 'Software Engineering Intern',
     company: 'Sparksoft Corporation',
@@ -150,14 +163,14 @@ export const experiences = [
     id: 2,
     title: 'Student IT Worker',
     company: 'University of Maryland School of Public Health',
-    duration: 'Feb 2025 – Present',
+    duration: 'Feb 2025 – April 2026',
     location: 'College Park, MD',
     description:
-      'Providing comprehensive IT and audiovisual support for academic operations, managing technical infrastructure for classes, events, and administrative functions.',
+      'Provided comprehensive IT and audiovisual support for academic operations, managing technical infrastructure for classes, events, and administrative functions.',
     achievements: [
-      'Set up and troubleshoot AV and IT support for classes and in-house events, handling tickets via Jira.',
-      'Assist professors, guests, and department heads with resolving computer issues efficiently.',
-      'Set up, maintain, and test audiovisual and IT systems for classes, seminars, and live events.',
+      'Set up and troubleshot AV and IT support for classes and in-house events, handling tickets via Jira.',
+      'Assisted professors, guests, and department heads with resolving computer issues efficiently.',
+      'Set up, maintained, and tested audiovisual and IT systems for classes, seminars, and live events.',
     ],
   },
   {
