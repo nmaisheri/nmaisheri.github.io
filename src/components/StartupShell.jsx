@@ -33,7 +33,7 @@ const projectStories = [
       'A system can have individually correct parts and still fail at the interfaces between them. Clear ownership and frequent integration tests beat waiting for a polished final assembly.',
     overcame:
       'The hardest failures appeared when hardware and software met. We iterated across sensor readings, motor behavior, and physical tolerances until the full vehicle behaved as one system.',
-    tags: ['Arduino', 'C++', '3D Printing', 'Team Leadership'],
+    tags: ['Arduino', 'C++', 'Team Leadership'],
   },
   {
     number: '03',

@@ -10,9 +10,6 @@ export default function About() {
           <Reveal as="p" className="eyebrow">
             About
           </Reveal>
-          <Reveal as="h2" className="section-title" delay={0.05}>
-            Engineering student, software-minded.
-          </Reveal>
           <Reveal as="p" className="section-lead" delay={0.1}>
             {profile.about}
           </Reveal>

@@ -100,9 +100,6 @@ export default function Projects() {
         <Reveal as="h2" className="section-title" delay={0.05}>
           Featured projects
         </Reveal>
-        <Reveal as="p" className="section-lead" delay={0.1}>
-          A selection of things I&apos;ve designed, built, and shipped.
-        </Reveal>
 
         <div className="project-grid">
           {projects.map((p, i) => (

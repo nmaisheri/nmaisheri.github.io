@@ -13,9 +13,6 @@ export default function Experience() {
         <Reveal as="h2" className="section-title" delay={0.05}>
           Professional experience
         </Reveal>
-        <Reveal as="p" className="section-lead" delay={0.1}>
-          Where I&apos;ve gained experience and contributed to meaningful work.
-        </Reveal>
 
         <div className="timeline">
           {experiences.map((exp, i) => (

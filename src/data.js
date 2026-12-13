@@ -27,7 +27,7 @@ export const profile = {
   name: 'Nipun Maisheri',
   role: 'Computer Engineering Student @ UMD',
   about:
-    'Sophomore pursuing computer engineering at the University of Maryland, College Park. Passionate about developing innovative solutions and exploring new technologies, with a current focus on software development and system design.',
+    'Junior pursuing computer engineering at the University of Maryland, College Park.',
   email: 'maisherinipun@gmail.com',
   phone: '(240) 665-9411',
   phoneHref: 'tel:+12406659411',
@@ -98,7 +98,7 @@ export const projects = [
       'Co-led a team of 8 to design and build a self-navigating vehicle, integrating sensors, dual motors, and servo arms with custom firmware.',
     details:
       'Presented the final system and design tradeoffs in a 15-minute technical showcase to an audience of over 200.',
-    technologies: ['Arduino', 'C++', 'Autodesk', '3D Printing', 'Sensor Integration'],
+    technologies: ['Arduino', 'C++', 'Autodesk', 'Sensor Integration'],
     type: 'Academic Project',
   },
   {
@@ -134,7 +134,7 @@ export const projects = [
 export const experiences = [
   {
     id: 4,
-    title: 'Teaching Fellow & Technical Lead',
+    title: 'Teaching Fellow',
     company: 'ENES100, University of Maryland',
     duration: 'August 2026 – Present',
     location: 'College Park, MD',
@@ -192,7 +192,7 @@ export const experiences = [
 export const skills = {
   'Programming Languages': ['Python', 'Java', 'JavaScript', 'C++', 'HTML/CSS', 'Swift'],
   'Frameworks & Tools': ['React', 'SwiftUI', 'Git', 'Jira', 'Arduino', 'Pytest'],
-  Technologies: ['AWS', 'Azure', 'Test Automation', 'AV Systems', '3D Printing'],
+  Technologies: ['AWS', 'Azure', 'Test Automation', 'AV Systems'],
 }
 
 export const navLinks = [
