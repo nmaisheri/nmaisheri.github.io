@@ -47,7 +47,7 @@ const ExperienceSection = () => {
     const [skills] = useState({
         "Programming Languages": ["Python", "Java", "JavaScript", "C++", "HTML/CSS", "Swift"],
         "Frameworks & Tools": ["SwiftUI", "Git", "Jira", "Arduino", "Pytest", "React"],
-        "Technologies": ["AWS", "Azure", "Test Automation", "AV Systems"]
+        "Technologies": ["Test Automation", "AV Systems"]
     });
 
     const ExperienceCard = ({ experience }) => (

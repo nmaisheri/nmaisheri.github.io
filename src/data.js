@@ -190,9 +190,9 @@ export const experiences = [
 ]
 
 export const skills = {
-  'Programming Languages': ['Python', 'Java', 'JavaScript', 'C++', 'HTML/CSS', 'Swift'],
-  'Frameworks & Tools': ['React', 'Svelte', 'Node.js', 'SwiftUI', 'Git', 'Jira', 'Arduino', 'Pytest'],
-  Technologies: ['Test Automation', 'AV Systems'],
+  Languages: ['Python', 'Java', 'JavaScript', 'C++', 'Swift', 'HTML/CSS'],
+  'Frameworks & Libraries': ['React', 'Svelte', 'Node.js', 'SwiftUI', 'Pytest'],
+  Tools: ['Git', 'Jira', 'Arduino'],
 }
 
 export const navLinks = [
