@@ -32,7 +32,7 @@ const ProjectsSection = () => {
             date: "April 2025",
             description: "Co-Lead a team of 8 to design and build a self-navigating vehicle. Integrated sensors, dual motors, and servo arms with custom firmware.",
             details: "Presented the final system and design tradeoffs in a 15-minute technical showcase to an audience of over 200.",
-            technologies: ["Arduino", "C++", "Autodesk", "3D Printing", "Sensor Integration"],
+            technologies: ["Arduino", "C++", "Autodesk", "Sensor Integration"],
             type: "Academic Project"
         },
         {

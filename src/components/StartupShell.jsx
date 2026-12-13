@@ -40,7 +40,7 @@ const projectStories = [
     title: 'This Portfolio',
     meta: 'Personal Project · 2025–Present',
     summary:
-      'The site you are reading: a responsive portfolio designed and built to make my work feel clear, personal, and easy to explore.',
+      'The site you are reading: a responsive portfolio I designed and built in React.',
     made:
       'I rebuilt an earlier static site in React, added a reusable content system, theme support, responsive layouts, canvas motion, and interactions that respect reduced-motion preferences.',
     learned:
@@ -231,10 +231,6 @@ export default function StartupShell({ theme, toggle }) {
           <div className="container">
             <Reveal as="p" className="eyebrow">Part 1 · Selected work</Reveal>
             <Reveal as="h2" className="section-title" delay={0.05}>Three projects that changed how I build.</Reveal>
-            <Reveal as="p" className="section-lead" delay={0.1}>
-              Each one pushed me beyond making something technically correct and toward
-              making something resilient, understandable, and useful.
-            </Reveal>
             <div className="shell-project-list">
               {projectStories.map((project, index) => (
                 <ProjectStory key={project.number} project={project} index={index} />

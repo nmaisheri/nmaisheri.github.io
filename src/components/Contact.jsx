@@ -26,8 +26,7 @@ export default function Contact() {
           Let&apos;s build something.
         </Reveal>
         <Reveal as="p" className="section-lead" delay={0.1}>
-          I&apos;m always interested in new opportunities and collaborations. Feel free to reach
-          out.
+          Feel free to reach out.
         </Reveal>
 
         <div className="contact-methods">

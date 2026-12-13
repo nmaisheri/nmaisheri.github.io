@@ -68,9 +68,9 @@ export const projects = [
     title: 'Interactive Website Portfolio',
     date: 'August 2025',
     description:
-      'A modern, responsive portfolio website with interactive particle animations and smooth transitions for an engaging user experience.',
+      'A responsive portfolio site with interactive particle animations.',
     details:
-      'Built with HTML, CSS, JavaScript, and React, this project showcases my front-end development and design skills.',
+      'Built with HTML, CSS, JavaScript, and React.',
     technologies: ['HTML/CSS', 'JavaScript', 'Canvas API', 'React'],
     links: {
       live: 'https://nmaisheri.github.io/',
@@ -106,7 +106,7 @@ export const projects = [
     title: 'Data Structure Visualizer',
     date: 'March 2025',
     description:
-      'A comprehensive suite of data structures and algorithms in Java, designed to help students understand core concepts through interactive visualizations and hands-on exercises.',
+      'A set of data structures and algorithms in Java with interactive visualizations and exercises for students learning core concepts.',
     details:
       'All user information was saved locally; generated over 45 different users, helping them learn the basics of object-oriented programming.',
     technologies: ['Java', 'JavaFX', 'Data Structures', 'Algorithms', 'Interactive UI'],
@@ -120,9 +120,9 @@ export const projects = [
     title: 'SmartClip',
     date: 'In Progress',
     description:
-      'A macOS clipboard manager built with Swift and SwiftUI that lets users store and manage multiple clipboard items efficiently.',
+      'A macOS clipboard manager built with Swift and SwiftUI that lets users store and manage multiple clipboard items.',
     details:
-      'Features search, categorization of clipboard items, and AI-powered summarization of text and images — designed to boost productivity.',
+      'Includes search, categories, and AI summaries of copied text and images.',
     technologies: ['Swift', 'SwiftUI', 'AI Integration'],
     type: 'Personal Project',
     links: {
@@ -152,10 +152,10 @@ export const experiences = [
     duration: 'June 2025 – August 2025',
     location: 'Columbia, MD',
     description:
-      'Designed and led development of high-performance automation solutions, focused on test infrastructure, framework development, and codebase optimization.',
+      'Built test automation tooling: a test dashboard, a Pytest framework, and a codebase reorganization.',
     achievements: [
-      'Implemented a high-performance test automation dashboard capable of processing 10,000+ test cases with real-time status visualization.',
-      'Developed a modular Pytest framework with intelligent test randomization, marker-based filtering, and dynamic execution timing.',
+      'Implemented a test automation dashboard capable of processing 10,000+ test cases with real-time status visualization.',
+      'Developed a modular Pytest framework with test randomization, marker-based filtering, and dynamic execution timing.',
       'Led a full codebase reorganization focused on modularity and long-term maintainability, improving scalability and developer productivity.',
     ],
   },
@@ -166,10 +166,10 @@ export const experiences = [
     duration: 'Feb 2025 – April 2026',
     location: 'College Park, MD',
     description:
-      'Provided comprehensive IT and audiovisual support for academic operations, managing technical infrastructure for classes, events, and administrative functions.',
+      'Provided IT and audiovisual support for classes, events, and administrative staff.',
     achievements: [
       'Set up and troubleshot AV and IT support for classes and in-house events, handling tickets via Jira.',
-      'Assisted professors, guests, and department heads with resolving computer issues efficiently.',
+      'Assisted professors, guests, and department heads with resolving computer issues.',
       'Set up, maintained, and tested audiovisual and IT systems for classes, seminars, and live events.',
     ],
   },
@@ -191,8 +191,8 @@ export const experiences = [
 
 export const skills = {
   'Programming Languages': ['Python', 'Java', 'JavaScript', 'C++', 'HTML/CSS', 'Swift'],
-  'Frameworks & Tools': ['React', 'SwiftUI', 'Git', 'Jira', 'Arduino', 'Pytest'],
-  Technologies: ['AWS', 'Azure', 'Test Automation', 'AV Systems'],
+  'Frameworks & Tools': ['React', 'Svelte', 'Node.js', 'SwiftUI', 'Git', 'Jira', 'Arduino', 'Pytest'],
+  Technologies: ['Test Automation', 'AV Systems'],
 }
 
 export const navLinks = [
